@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net10.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
@@ -21,6 +21,14 @@
     <PackageReference Include="SkiaSharp.Views" Version="3.119.1" />
     <PackageReference Include="SkiaSharp.Views.Desktop.Common" Version="3.119.1" />
     <PackageReference Include="SkiaSharp.Views.WPF" Version="3.119.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="V2\Charting\Controllers\" />
+    <Folder Include="V2\Charting\Controls\" />
+    <Folder Include="V2\Charting\Layers\" />
+    <Folder Include="V2\Charting\Performance\" />
+    <Folder Include="V2\Core\" />
   </ItemGroup>
 
 </Project>
